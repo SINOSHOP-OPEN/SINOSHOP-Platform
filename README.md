@@ -1,73 +1,35 @@
-﻿<!-- SINOSHOP SYSTEM STRIP:BEGIN -->
-<table align="center">
-<tr>
-<td><b>🌊 SINOSHOP 星系</b></td>
-<td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/index.html#eval-kit">评审直链</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/harmony.html">🕊️ 致众生和谐书</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/manifesto.html">📜 海洋文明工程宣言</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
-</tr>
-</table>
-<!-- SINOSHOP SYSTEM STRIP:END -->
+# SINOSHOP-Platform - Open Marine Engineering Ecosystem
+
+Based on the SLFS core specifications defined by SINOSHOP-OS, the projects below build an open marine engineering ecosystem.
+
+## Ecosystem Projects
+
+- SINOSHIP-OpenICE - polar hydrogen energy full-chain simulation platform, fully compliant with the SLFS physical baseline
+- SINOSHIP - ship design and shipping open-source infrastructure: modeling, simulation and optimization toolset
+- SINOhotSKIN - adaptive thermal protection standard modular system for reusable spacecraft
+
+## Quick Links
+
+- Project homepage: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
+- Chinese primary repository: [https://gitee.com/sinoshop/sinoshop-os](https://gitee.com/sinoshop/sinoshop-os)
+- International mirror (GitHub): [https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform](https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform)
+- Galaxy navigation: [https://gitee.com/sinoshop/sinoshop-hub](https://gitee.com/sinoshop/sinoshop-hub)
+- Evaluation kit: [https://sinoshop-open.github.io/webpage/index.html#eval-kit](https://sinoshop-open.github.io/webpage/index.html#eval-kit)
+- Letter on harmony of all beings: [https://sinoshop-open.github.io/webpage/harmony.html](https://sinoshop-open.github.io/webpage/harmony.html)
+- Manifesto of ocean civilisation engineering: [https://sinoshop-open.github.io/webpage/docs/manifesto.html](https://sinoshop-open.github.io/webpage/docs/manifesto.html)
+- Technical whitepaper: [https://sinoshop-open.github.io/webpage/whitepaper.html](https://sinoshop-open.github.io/webpage/whitepaper.html)
+- Gitee organisation: [https://gitee.com/sinoshop](https://gitee.com/sinoshop)
+- GitHub organisation: [https://github.com/SINOSHOP-OPEN](https://github.com/SINOSHOP-OPEN)
+- Contact: standards@sinoshop.org
+
+## Contributing
+
+Contributions from developers and engineers worldwide are welcome. Fork the repository, create a feature branch, commit your changes, push the branch and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the code of conduct and submission process.
+
+## License
+
+Distributed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
 
 ---
 
-## 🌿 Ecosystem Projects
-
-Based on the SLFS core specifications defined by SINOSHOP-OS, the following projects are building an open marine engineering ecosystem:
-
-| Project | Description |
-| :--- | :--- |
-| **SINOSHIP-OpenICE** | Polar hydrogen energy full-chain simulation platform — fully compliant with SLFS physical baseline (135m×27m, five-layer load cancellation) |
-| **SINOSHIP** | Ship design and shipping open-source infrastructure — modeling, simulation, and optimization toolset |
-| **SINOhotSKIN** | Adaptive thermal protection standard modular system — "Oriental Ceramic Armor" for reusable spacecraft |
-
----
-
-## 🔗 Quick Links
-
-- 🏠 **Project Homepage**: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
-- 📂 **Chinese Primary Repository**: [https://gitee.com/sinoshop/sinoshop-os](https://gitee.com/sinoshop/sinoshop-os)
-- 🌐 **International Mirror (GitHub)**: [https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform](https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform)
-- 📧 **Contact Email**: standards@sinoshop.org
-
----
-
-## 🤝 Contributing
-
-We welcome contributions from developers and engineers worldwide!
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
-
----
-
-## 📄 License
-
-Distributed under the **Apache License 2.0**. See [LICENSE](LICENSE) for more information.
-
----
-
-## 📬 Contact & Community
-
-- **Email**: standards@sinoshop.org
-- **Project Homepage**: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
-- **Gitee Organization**: [https://gitee.com/sinoshop](https://gitee.com/sinoshop)
-- **GitHub Organization**: [https://github.com/SINOSHOP-OPEN](https://github.com/SINOSHOP-OPEN)
-
----
-
-> 🌊 **Sea Generates Power → Power Sustains Ships → Ships Bridge Cities → Cities Benefit People → Aerospace for All → Harmony for All Beings.**
->
-> ✨ **Loyalty shines through ages; benevolence spreads across seasons.**
-> 🌐🇨🇳 **中文版本**: [在 Gitee 上查看](https://gitee.com/sinoshop/sinoshop-os)
----
-
-*Last Updated: 2026-08-31 | SLFS V17.2-REV.2*
+[ 中文版 / Chinese ](README_CN.md) | [ English ](README.md)
