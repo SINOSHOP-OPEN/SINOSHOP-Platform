@@ -1,15 +1,30 @@
-﻿[ English ](README.md)
+[ English ](README.md)
+<!-- OFFICIAL DOMAINS:BEGIN -->
+<table align="center">
+<tr>
+<td><b>🌊 官方域名 / Official domains</b></td>
+<td>权威主域 / Root domain: sinoshop.org</td>
+<td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
+<td><a href="https://ou.sinoshop.org">善乐生 AI 开放学堂 / AI Open University</a></td>
+<td><a href="https://www.sinosft.com">历史品牌入口 / Legacy brand entry</a> → <a href="https://open.sinoshop.org">open.sinoshop.org</a></td>
+</tr>
+<tr>
+<td colspan="5"><b>本仓库 / This repository:</b> <code>sinoshop.org（权威主域）· open.sinoshop.org</code> · 代码仓入口 / Repo entries: <a href="https://sft.sinoshop.org">sft</a> · <a href="https://port.sinoshop.org">port</a> · <a href="https://ship.sinoshop.org">ship</a></td>
+</tr>
+</table>
+<!-- OFFICIAL DOMAINS:END -->
+
 
 <!-- SINOSHOP SYSTEM STRIP:BEGIN -->
 <table align="center">
 <tr>
 <td><b>🌊 SINOSHOP 星系</b></td>
 <td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/index.html#eval-kit">评审直链</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/harmony.html">🕊️ 致众生和谐书</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/manifesto.html">📜 海洋文明工程宣言</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
+<td><a href="https://open.sinoshop.org/">官网</a></td>
+<td><a href="https://open.sinoshop.org/index.html#eval-kit">评审直链</a></td>
+<td><a href="https://open.sinoshop.org/harmony.html">🕊️ 致众生和谐书</a></td>
+<td><a href="https://open.sinoshop.org/docs/manifesto.html">📜 海洋文明工程宣言</a></td>
+<td><a href="https://open.sinoshop.org/whitepaper.html">技术白皮书</a></td>
 </tr>
 </table>
 <!-- SINOSHOP SYSTEM STRIP:END -->
@@ -30,7 +45,7 @@ Based on the SLFS core specifications defined by SINOSHOP-OS, the following proj
 
 ## 🔗 Quick Links
 
-- 🏠 **Project Homepage**: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
+- 🏠 **Project Homepage**: [https://open.sinoshop.org/](https://open.sinoshop.org/)
 - 📂 **Chinese Primary Repository**: [https://gitee.com/sinoshop/sinoshop-os](https://gitee.com/sinoshop/sinoshop-os)
 - 🌐 **International Mirror (GitHub)**: [https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform](https://github.com/SINOSHOP-OPEN/SINOSHOP-Platform)
 - 📧 **Contact Email**: standards@sinoshop.org
@@ -60,7 +75,7 @@ Distributed under the **Apache License 2.0**. See [LICENSE](LICENSE) for more in
 ## 📬 Contact & Community
 
 - **Email**: standards@sinoshop.org
-- **Project Homepage**: [https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)
+- **Project Homepage**: [https://open.sinoshop.org/](https://open.sinoshop.org/)
 - **Gitee Organization**: [https://gitee.com/sinoshop](https://gitee.com/sinoshop)
 - **GitHub Organization**: [https://github.com/SINOSHOP-OPEN](https://github.com/SINOSHOP-OPEN)
 
