@@ -1,0 +1,76 @@
+name: Community Content Triage
+run-name: AI content triage with human final review
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created, edited]
+  discussion:
+    types: [created, edited]
+  discussion_comment:
+    types: [created, edited]
+  pull_request_target:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      sample_text:
+        description: "Optional sample text for self-test"
+        required: false
+        default: "Please help me reproduce this technical assertion."
+      expected_verdict:
+        description: "Expected verdict: ALLOW, REVIEW or BLOCK"
+        required: false
+        default: "ALLOW"
+
+permissions:
+  contents: write
+  issues: write
+  discussions: write
+  pull-requests: write
+
+concurrency:
+  group: content-triage-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EVENT_NAME: ${{ github.event_name }}
+      CONTENT_MAINTAINER: ${{ vars.CONTENT_MAINTAINER || 'SinoSir' }}
+      CONTENT_RULE_VERSION: ${{ vars.CONTENT_RULE_VERSION || 'V1.0-P0' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run offline classifier self-test
+        run: python .github/scripts/content_triage.py --self-test
+
+      - name: Ensure triage labels
+        if: github.event_name != 'workflow_dispatch'
+        run: python .github/scripts/content_triage.py --ensure-labels
+
+      - name: Classify interaction and open review task when needed
+        if: github.event_name != 'workflow_dispatch'
+        run: python .github/scripts/content_triage.py --triage
+
+      - name: Append privacy-safe audit record to DevLog
+        if: github.event_name != 'workflow_dispatch'
+        run: |
+          git config user.name "sinoshop-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add devlog/CONTENT_REVIEW_AUDIT.md
+          if git diff --cached --quiet; then
+            echo "No ledger change"
+          else
+            git commit -m "chore: append content review audit record"
+            git push
+          fi
