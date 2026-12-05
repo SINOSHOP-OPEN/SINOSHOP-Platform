@@ -1,4 +1,29 @@
 [ English ](README.md)
+
+<!-- REPO_LOGO:BEGIN -->
+<div align="center">
+  <img src="assets/logo/sinoshop-medallion.png" alt="SINOSHOP" width="120" />
+  <br /><b>SINOSHOP 海洋家园 · 开源生态</b>
+</div>
+
+<!-- REPO_LOGO:END -->
+
+<!-- REPO_MOTIFS:BEGIN -->
+<div align="center">
+<b>中华传统纹样 · 原作者水印署名保留 / Traditional motifs · author watermark preserved</b><br />
+<img src="assets/motifs/motif_001.png" alt="火焰纹" width="72" title="火焰纹" />
+<img src="assets/motifs/motif_002.png" alt="冰晶纹" width="72" title="冰晶纹" />
+<img src="assets/motifs/motif_003.png" alt="璎珞纹" width="72" title="璎珞纹" />
+<img src="assets/motifs/motif_004.png" alt="莲花冠" width="72" title="莲花冠" />
+<img src="assets/motifs/motif_005.png" alt="水波纹" width="72" title="水波纹" />
+<img src="assets/motifs/motif_006.png" alt="卷草冠" width="72" title="卷草冠" />
+<img src="assets/motifs/motif_007.png" alt="牡丹纹" width="72" title="牡丹纹" />
+<img src="assets/motifs/motif_008.png" alt="藻井纹" width="72" title="藻井纹" />
+<img src="assets/motifs/motif_009.png" alt="云纹" width="72" title="云纹" />
+</div>
+
+<!-- REPO_MOTIFS:END -->
+
 <!-- OFFICIAL DOMAINS:BEGIN -->
 <table align="center">
 <tr>
