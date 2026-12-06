@@ -31,7 +31,7 @@
 <td>权威主域 / Root domain: sinoshop.org</td>
 <td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
 <td><a href="https://ou.sinoshop.org">善乐生 AI 开放学堂 / AI Open University</a></td>
-<td><a href="https://www.sinosft.com">历史品牌入口 / Legacy brand entry</a> → <a href="https://open.sinoshop.org">open.sinoshop.org</a></td>
+<td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
 </tr>
 <tr>
 <td colspan="5"><b>本仓库 / This repository:</b> <code>sinoshop.org（权威主域）· open.sinoshop.org</code> · 代码仓入口 / Repo entries: <a href="https://sft.sinoshop.org">sft</a> · <a href="https://port.sinoshop.org">port</a> · <a href="https://ship.sinoshop.org">ship</a></td>
