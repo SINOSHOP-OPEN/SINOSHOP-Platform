@@ -1,3 +1,11 @@
+# AI 海洋工程能力验证平台
+AI Marine Engineering Capability Verification Platform
+
+> 验证悬浮隧道、浮桥、悬浮港海洋家园工程的人、AI、产品、技术能力
+> Verifying the Capabilities of Humans, AI, Products, and Technologies in Submerged Tunnels, Floating Bridges, and Floating-Port Ocean-Homeland Projects.
+
+---
+
 # SINOSHOP-Platform - Open Marine Engineering Ecosystem
 
 <!-- REPO_LOGO:BEGIN -->
